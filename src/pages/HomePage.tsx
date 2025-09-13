@@ -254,6 +254,7 @@ const HomePage: React.FC = () => {
               <p>© 2023 MindMapper. All rights reserved.</p>
             </div>
             <div className="flex space-x-6">
+              <Link to="/contact" className="hover:underline">Contact Us</Link>
               <button className="hover:underline">Privacy Policy</button>
               <button className="hover:underline">Terms of Service</button>
             </div>

@@ -154,6 +154,9 @@ const Dashboard: React.FC = () => {
               <h3 className="text-lg font-bold mb-4">Contact Us</h3>
               <p className="text-sm">Email: support@mindmapper.com</p>
               <p className="text-sm">Phone: +123-456-7890</p>
+              <Link to="/contact" className="text-sm text-blue-600 hover:underline mt-2 inline-block">
+                View Full Contact Page
+              </Link>
             </div>
             
             <div>
